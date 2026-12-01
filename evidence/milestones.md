@@ -19,6 +19,7 @@
 - **December 21, 2025**: Completed - Introduction to Cybersecurity in Cisco Networking Academy
   
 ### Achievements:
+- **December 01, 2026**: Completed Tryhackme - Intro to Logs
 - **November 25, 2026**: Completed Tryhackme - RAG Security Fundamentals
 - **November 25, 2026**: Completed Tryhackme - Principles of Security
 - **November 25, 2026**: Completed Tryhackme - Threat Modelling 
